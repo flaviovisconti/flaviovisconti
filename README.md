@@ -7,7 +7,8 @@ Mi interessano lo sviluppo software, i dati e le applicazioni dell'Intelligenza 
 
 | Progetto | Descrizione | Tecnologie |
 |---|---|---|
-| [**VECTA**](https://github.com/flaviovisconti/vecta) | Sensore ad anello per il bilanciere che misura la velocità degli esercizi, con app di analisi | ESP32-C3, KiCad, C++ (Arduino), Bluetooth LE, Next.js, MediaPipe ([app](https://github.com/flaviovisconti/vecta-app)) |
+| [**VECTA**](https://github.com/flaviovisconti/vecta) | Sensore ad anello per il bilanciere che misura la velocità degli esercizi, con app di analisi | ESP32-C3, KiCad, C++ (Arduino), Bluetooth LE |
+| [**VECTA App**](https://github.com/flaviovisconti/vecta-app) | Web app di VECTA: analizza i video di squat e stacco e riceve i dati del sensore via Bluetooth | Next.js, TypeScript, MediaPipe, Web Bluetooth |
 | [**TwoSeats**](https://github.com/flaviovisconti/twoseats) | App social sul cinema con "Match" per scegliere cosa guardare insieme. Online su [twoseatsapp.com](https://twoseatsapp.com) | Java, Spring Boot, PostgreSQL, WebSocket, Flutter, API TMDB |
 
 ## Come lavoro con l'AI
