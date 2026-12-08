@@ -1,16 +1,19 @@
-## Hi there 👋
+Ciao, sono Flavio 👋
 
-<!--
-**flaviovisconti/flaviovisconti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Studente di Informatica alla Sapienza Università di Roma, diplomato in Informatica e Telecomunicazioni. Mi interessano lo sviluppo software, i dati e le applicazioni dell'Intelligenza Artificiale.
 
-Here are some ideas to get you started:
+Progetti
+Progetto	Descrizione	Tecnologie
+VECTA	Sensore ad anello per il bilanciere che misura la velocità degli esercizi, con app di analisi	ESP32-C3, KiCad, C++ (Arduino), Bluetooth LE, Next.js, MediaPipe
+TwoSeats	App social sul cinema con "Couple Match" per scegliere un film in coppia	Java, Spring Boot, PostgreSQL, WebSocket, Flutter, API TMDB
+Come lavoro con l'AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I miei progetti sono realizzati con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice. Io mi occupo di ideazione, requisiti, scelte tecniche, integrazione dei componenti e test, e uso questi progetti per imparare a fondo le tecnologie coinvolte.
+
+Competenze
+
+Python (base) · Java · SQL / MySQL · HTML5 / CSS3 · Git · Reti (Cisco Packet Tracer) · GDPR e sicurezza informatica
+
+Contatti
+
+📧 flaviovisconti@icloud.com
