@@ -1,19 +1,24 @@
-Ciao, sono Flavio 👋
+# Ciao, sono Flavio 👋
 
-Studente di Informatica alla Sapienza Università di Roma, diplomato in Informatica e Telecomunicazioni. Mi interessano lo sviluppo software, i dati e le applicazioni dell'Intelligenza Artificiale.
+Studente di Informatica alla **Sapienza Università di Roma**, diplomato in Informatica e Telecomunicazioni.
+Mi interessano lo sviluppo software, i dati e le applicazioni dell'Intelligenza Artificiale.
 
-Progetti
-Progetto	Descrizione	Tecnologie
-VECTA	Sensore ad anello per il bilanciere che misura la velocità degli esercizi, con app di analisi	ESP32-C3, KiCad, C++ (Arduino), Bluetooth LE, Next.js, MediaPipe
-TwoSeats	App social sul cinema con "Couple Match" per scegliere un film in coppia	Java, Spring Boot, PostgreSQL, WebSocket, Flutter, API TMDB
-Come lavoro con l'AI
+## Progetti
 
-I miei progetti sono realizzati con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice. Io mi occupo di ideazione, requisiti, scelte tecniche, integrazione dei componenti e test, e uso questi progetti per imparare a fondo le tecnologie coinvolte.
+| Progetto | Descrizione | Tecnologie |
+|---|---|---|
+| [**VECTA**](https://github.com/flaviovisconti/vecta) | Sensore ad anello per il bilanciere che misura la velocità degli esercizi, con app di analisi | ESP32-C3, KiCad, C++ (Arduino), Bluetooth LE, Next.js, MediaPipe |
+| [**TwoSeats**](https://github.com/flaviovisconti/twoseats) | App social sul cinema con "Couple Match" per scegliere un film in coppia | Java, Spring Boot, PostgreSQL, WebSocket, Flutter, API TMDB |
 
-Competenze
+## Come lavoro con l'AI
+
+I miei progetti sono realizzati con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice.
+Io mi occupo di ideazione, requisiti, scelte tecniche, integrazione dei componenti e test, e uso questi progetti per imparare a fondo le tecnologie coinvolte.
+
+## Competenze
 
 Python (base) · Java · SQL / MySQL · HTML5 / CSS3 · Git · Reti (Cisco Packet Tracer) · GDPR e sicurezza informatica
 
-Contatti
+## Contatti
 
 📧 flaviovisconti@icloud.com
